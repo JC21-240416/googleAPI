@@ -1,0 +1,136 @@
+
+@charset "UTF-8";
+
+/* 全体 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Meiryo", sans-serif;
+    background-color: #f8f5f0;
+    color: #333;
+}
+
+/* ヘッダー */
+header {
+    background-color: #702d20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* メイン */
+.main {
+    width: 80%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* 見出し */
+h2 {
+    color: #702d20;
+    border-bottom: 2px solid #c69b70;
+    padding-bottom: 8px;
+}
+
+/* 検索フォーム */
+.search-box {
+    background-color: #f5eee5;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* 入力欄 */
+input[type="text"] {
+    width: 65%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* ボタン */
+button {
+    padding: 10px 20px;
+    background-color: #a34b32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #702d20;
+}
+
+/* メニュー */
+.menu-item {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #faf6f0;
+    border-left: 4px solid #a34b32;
+    border-radius: 4px;
+}
+
+.menu-item h3 {
+    color: #702d20;
+}
+
+.menu-item strong {
+    color: #a34b32;
+    font-size: 18px;
+}
+
+/* 店舗情報 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f5eee5;
+    width: 30%;
+}
+
+/* 地図 */
+.map {
+    background-color: #eee;
+    padding: 40px;
+    text-align: center;
+}
+
+/* リンク */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #a34b32;
+}
+
+/* フッター */
+footer {
+    background-color: #702d20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
